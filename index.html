@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bhawna Singh | Java Backend Developer</title>
-<meta name="description" content="Bhawna Singh, Java Backend Developer with 2.5+ years building production-grade REST APIs and microservices with Spring Boot, MySQL, Docker, Kubernetes and AWS.">
-<meta name="keywords" content="Java Backend Developer, Spring Boot, Microservices, REST API, Hibernate, MySQL, PostgreSQL, Docker, Kubernetes, AWS, Noida">
+<meta name="description" content="Bhawna Singh, Java Backend Developer with ~3 years building production-grade RESTful APIs and Spring Boot microservices with Spring Data JPA, Hibernate, PostgreSQL, Redis, Docker and AWS.">
+<meta name="keywords" content="Java Backend Developer, Spring Boot, Microservices, REST API, Spring Security, JWT, Hibernate, JPA, MySQL, PostgreSQL, Redis, Docker, Jenkins, AWS, Noida">
 <meta name="author" content="Bhawna Singh">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Bhawna Singh | Java Backend Developer">
-<meta property="og:description" content="Production-grade REST APIs and microservices with Java, Spring Boot, Docker, Kubernetes and AWS.">
+<meta property="og:description" content="Production-grade RESTful APIs and Spring Boot microservices with Java, JPA/Hibernate, Docker and AWS.">
 <meta property="og:url" content="https://bhawnasingh3010.github.io/">
+<meta property="og:image" content="https://bhawnasingh3010.github.io/bhawna-singh.jpg">
 <meta name="theme-color" content="#070b16">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236ee7b7'/%3E%3Cstop offset='1' stop-color='%237dd3fc'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='50%25' y='56%25' font-family='Arial' font-weight='700' font-size='28' fill='%23070b16' text-anchor='middle' dominant-baseline='middle'%3EBS%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -154,6 +155,11 @@
   .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
   .about-grid p{color:var(--muted);margin-bottom:14px}
   .about-grid p strong{color:var(--text);font-weight:600}
+  .about-side{display:grid;gap:20px}
+  .portrait{position:relative;margin:0;border-radius:24px;padding:3px;background:var(--grad);background-size:200% auto;animation:shine 6s linear infinite;box-shadow:0 30px 70px -30px color-mix(in srgb,var(--accent2) 60%,transparent)}
+  .portrait img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 30%;border-radius:21px;background:var(--bg2)}
+  .portrait figcaption{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.75rem;color:#e8edf7;background:rgba(7,11,22,.72);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.12);padding:6px 12px;border-radius:99px}
+  .portrait figcaption b{width:8px;height:8px;border-radius:50%;background:#6ee7b7}
   .facts{padding:10px 26px}
   .facts div{display:flex;justify-content:space-between;gap:16px;font-size:.93rem;border-bottom:1px dashed var(--line);padding:15px 0;position:relative}
   .facts div:last-child{border:0}
@@ -221,17 +227,6 @@
   .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
   .tag{font-family:var(--mono);font-size:.74rem;padding:4px 10px;border-radius:8px;background:var(--bg2);border:1px solid var(--line);color:var(--muted)}
 
-  /* repos */
-  .repos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
-  .repo{padding:22px;display:flex;flex-direction:column;gap:8px}
-  .repo h4{font-family:var(--mono);font-size:.95rem;color:var(--accent2);word-break:break-word;display:flex;align-items:center;gap:8px}
-  .repo h4 svg{width:16px;height:16px;flex:none;color:var(--muted)}
-  .repo p{color:var(--muted);font-size:.88rem;flex:1}
-  .repo small{color:var(--muted);font-family:var(--mono);font-size:.74rem;display:flex;align-items:center;gap:6px}
-  .repo small i{width:9px;height:9px;border-radius:50%}
-  .repos-note{color:var(--muted);margin-top:24px;font-size:.93rem}
-  .repos-note a{color:var(--accent);font-weight:600}
-
   /* ---------- skills ---------- */
   .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
   .skill{padding:26px}
@@ -278,7 +273,7 @@
     .term{transform:none}
     .swipe{display:block}
     .stats{grid-template-columns:repeat(2,1fr);margin-top:0}
-    .skills,.ach,.repos,.principles{grid-template-columns:1fr 1fr}
+    .skills,.ach,.principles{grid-template-columns:1fr 1fr}
     .links{display:none;position:absolute;top:70px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px 16px}
     .links.open{display:flex}
     .links a{padding:12px;width:100%}
@@ -290,7 +285,7 @@
     #glow{display:none}
   }
   @media (max-width:600px){
-    .skills,.ach,.repos,.principles{grid-template-columns:1fr}
+    .skills,.ach,.principles{grid-template-columns:1fr}
     .job,.proj{padding:22px}
     .timeline{padding-left:30px}
     .timeline::before,.tl-fill{left:6px}.tl-dot{left:-3px}
@@ -350,13 +345,13 @@
   <div class="blob a"></div><div class="blob b"></div>
   <div class="wrap hero-grid">
     <div>
-      <div class="status"><b></b>Open to Java Backend opportunities</div>
-      <h1><span class="line"><span>Hi, I'm</span></span><span class="line"><span class="gt">Bhawna Singh.</span></span></h1>
-      <p class="typed">I build <b id="typed">scalable REST APIs</b></p>
-      <p class="lead">Java Backend Developer with 2.5+ years shipping production-grade microservices: multi-tenant ERP platforms, subscription billing engines and secure, fast backends that real users depend on every day.</p>
+      <div class="status"><b></b><span id="status-text">Open to Java Backend opportunities</span></div>
+      <h1><span class="line"><span>Hi, I'm</span></span><span class="line"><span class="gt" id="hero-name">Bhawna Singh.</span></span></h1>
+      <p class="typed">I build <b id="typed">scalable RESTful APIs</b></p>
+      <p class="lead" id="hero-lead">Java Backend Developer with ~3 years of experience engineering production-grade RESTful APIs and Spring Boot microservices: multi-tenant ERP platforms, subscription billing engines and secure, low-latency backends that real users depend on every day.</p>
       <div class="cta">
         <a class="btn primary magnetic" href="#projects">View my work →</a>
-        <a class="btn magnetic" href="Bhawna_Singh_Resume.pdf" download>
+        <a class="btn magnetic resume-link" href="Bhawna_Singh_Resume.pdf" download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Download Resume</a>
       </div>
       <div class="socials">
@@ -372,7 +367,7 @@
     <div class="term-wrap">
       <div class="chip-float c1"><i></i>Spring Boot</div>
       <div class="chip-float c4"><i></i>AWS</div>
-      <div class="chip-float c2"><i></i>Kubernetes</div>
+      <div class="chip-float c2"><i></i>Docker</div>
       <div class="chip-float c3"><i></i>MySQL</div>
       <div class="term" aria-label="Animated example API call">
         <div class="term-top"><i></i><i></i><i></i><span>bhawna@backend: ~/erp-platform</span></div>
@@ -384,9 +379,9 @@
 </header>
 
 <div class="wrap" id="stats">
-  <div class="stats">
+  <div class="stats" id="stats-grid">
     <div class="stat reveal"><b><span class="gt" data-count="100" data-suffix="+">100+</span></b><span>Production REST APIs delivered</span></div>
-    <div class="stat reveal" style="--d:.1s"><b><span class="gt" data-count="2.5" data-suffix="+ yrs" data-dec="1">2.5+ yrs</span></b><span>Backend engineering experience</span></div>
+    <div class="stat reveal" style="--d:.1s"><b><span class="gt" data-count="3" data-prefix="~" data-suffix=" yrs">~3 yrs</span></b><span>Backend engineering experience</span></div>
     <div class="stat reveal" style="--d:.2s"><b><span class="gt" data-count="200" data-prefix="&lt;" data-suffix=" ms">&lt;200 ms</span></b><span>API response times under load</span></div>
     <div class="stat reveal" style="--d:.3s"><b><span class="gt" data-count="30" data-prefix="20–" data-suffix="%">20–30%</span></b><span>Faster APIs via SQL &amp; JPA tuning</span></div>
   </div>
@@ -394,8 +389,8 @@
 
 <div class="marquee" aria-hidden="true">
   <div class="track">
-    <span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>Hibernate / JPA</span><span>Microservices</span><span>REST APIs</span><span>MySQL</span><span>PostgreSQL</span><span>Docker</span><span>Kubernetes</span><span>AWS</span><span>JWT · RBAC</span><span>CI/CD</span><span>Maven</span>
-    <span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>Hibernate / JPA</span><span>Microservices</span><span>REST APIs</span><span>MySQL</span><span>PostgreSQL</span><span>Docker</span><span>Kubernetes</span><span>AWS</span><span>JWT · RBAC</span><span>CI/CD</span><span>Maven</span>
+    <span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>Spring Data JPA</span><span>Hibernate</span><span>Microservices</span><span>RESTful APIs</span><span>MySQL</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span><span>Jenkins</span><span>AWS</span><span>JWT · RBAC</span><span>CI/CD</span><span>Maven</span>
+    <span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>Spring Data JPA</span><span>Hibernate</span><span>Microservices</span><span>RESTful APIs</span><span>MySQL</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span><span>Jenkins</span><span>AWS</span><span>JWT · RBAC</span><span>CI/CD</span><span>Maven</span>
   </div>
 </div>
 
@@ -404,16 +399,24 @@
     <div class="reveal">
       <p class="eyebrow">About me</p>
       <h2>Backend engineer who cares about <span class="gt">clean architecture</span> and measurable results.</h2>
-      <p>I'm an <strong>Associate Software Engineer at Goorbit Technology</strong>, where I've owned backend development end to end, from system design to production deployment and maintenance.</p>
-      <p>My work centres on <strong>Java and Spring Boot</strong>: multi-tenant architecture with strict data isolation, query and ORM performance tuning, secure stateless auth with <strong>JWT and RBAC</strong>, and containerised releases with <strong>Docker, Kubernetes and CI/CD</strong>.</p>
-      <p>I follow SOLID principles, like a lean query plan, and measure success in numbers: faster responses, fewer manual steps and fewer production surprises.</p>
+      <div id="about-text">
+      <p>I'm an <strong>Associate Software Engineer at Goorbit Technology</strong>, where I own backend development end to end: system design, API contracts, persistence, security, containerisation and production deployment.</p>
+      <p>My core stack is <strong>Java and Spring Boot</strong> with <strong>Spring Data JPA and Hibernate</strong>: multi-tenant architecture with strict data isolation, layered Controller–Service–Repository design, JPA/Hibernate performance tuning (N+1 elimination, fetch strategies, indexing), stateless <strong>JWT authentication with RBAC</strong>, and <strong>Docker</strong>-based CI/CD releases on <strong>AWS</strong>.</p>
+      <p>I follow SOLID principles, keep transactional boundaries explicit, and measure success in numbers: lower latency, fewer manual steps and fewer production surprises.</p>
+      </div>
     </div>
-    <div class="facts glass reveal" style="--d:.15s">
+    <div class="about-side">
+    <figure class="portrait reveal" style="--d:.1s">
+      <img src="bhawna-singh.jpg" width="640" height="640" alt="Bhawna Singh, Java Backend Developer" loading="lazy" decoding="async">
+      <figcaption><b></b>Backend Developer · Noida</figcaption>
+    </figure>
+    <div class="facts glass reveal" style="--d:.15s" id="facts">
       <div><span>Role</span><b>Associate Software Engineer</b></div>
       <div><span>Company</span><b>Goorbit Technology</b></div>
-      <div><span>Focus</span><b>Java · Spring Boot · APIs</b></div>
+      <div><span>Focus</span><b>Java · Spring Boot · REST APIs</b></div>
       <div><span>Location</span><b>Noida, India</b></div>
       <div><span>Education</span><b>B.Tech IT, AKGEC</b></div>
+    </div>
     </div>
   </div>
 </section>
@@ -427,12 +430,12 @@
     <div class="arch glass reveal">
       <p class="swipe">← swipe to explore the diagram →</p>
       <div class="arch-scroll">
-      <svg viewBox="0 0 1000 400" role="img" aria-label="Architecture diagram: Client to API Gateway with JWT and RBAC, to Tenant, Academic and Billing services in Kubernetes, backed by cache and MySQL">
+      <svg viewBox="0 0 1000 400" role="img" aria-label="Architecture diagram: Client to API Gateway with JWT and RBAC, to Tenant, Academic and Billing services in Docker containers on AWS, backed by cache and MySQL">
         <defs>
           <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
         </defs>
         <rect class="zone" x="400" y="20" width="300" height="360" rx="18"/>
-        <text class="zl" x="418" y="44">☸ kubernetes cluster · docker</text>
+        <text class="zl" x="418" y="44">spring boot services · docker · aws</text>
         <rect class="zone" x="760" y="70" width="225" height="260" rx="18"/>
         <text class="zl" x="778" y="94">data layer · cloud</text>
 
@@ -471,7 +474,7 @@
     <div class="principles">
       <div class="glass reveal"><div class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2 4 6v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10V6z"/></svg></div><h3>Secure by default</h3><p>Stateless JWT auth and role-based access on every critical route, with strict tenant data isolation.</p></div>
       <div class="glass reveal" style="--d:.1s"><div class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></div><h3>Fast under load</h3><p>Pagination, caching, tuned queries and no N+1s keep APIs under 200 ms with concurrent users.</p></div>
-      <div class="glass reveal" style="--d:.2s"><div class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div><h3>Modular &amp; shippable</h3><p>SOLID, loosely coupled modules, containerised with Docker and Kubernetes and released via CI/CD.</p></div>
+      <div class="glass reveal" style="--d:.2s"><div class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div><h3>Modular &amp; shippable</h3><p>SOLID, loosely coupled service layers, containerised with Docker and released to AWS through Jenkins CI/CD pipelines.</p></div>
     </div>
   </div>
 </section>
@@ -483,18 +486,20 @@
     <div class="timeline" id="timeline">
       <div class="tl-fill" id="tlfill"></div>
       <div class="tl-dot"></div>
+      <div id="jobs">
       <div class="job glass reveal">
         <div class="job-head">
-          <div><h3>Associate Software Engineer</h3><div class="co">Goorbit Technology Pvt Ltd · Noida</div></div>
+          <div><h3>Associate Software Engineer</h3><div class="co">Goorbit Technology Pvt Ltd · Noida, India</div></div>
           <span class="pill">Apr 2024 – Present</span>
         </div>
         <ul>
-          <li>Built and delivered <b>100+ production-grade REST APIs</b> with Java and Spring Boot, owning backend development from system design to deployment.</li>
-          <li>Developed scalable <b>multi-tenant ERP</b>, subscription, billing and customer management systems following <b>SOLID</b> principles.</li>
-          <li>Optimised SQL, eliminated <b>N+1 queries</b> and tuned JPA/Hibernate mappings, improving API response time by <b>20–30%</b>.</li>
-          <li>Secured 10+ endpoints with stateless <b>JWT authentication and RBAC</b> via Spring Security.</li>
-          <li>Containerised and shipped cloud-ready services with <b>Docker, Kubernetes and CI/CD pipelines</b> for reliable, seamless releases.</li>
+          <li>Designed and delivered <b>100+ production-grade RESTful APIs</b> in Java and Spring Boot using a layered <b>Controller–Service–Repository</b> architecture, DTO mapping and centralized exception handling (@ControllerAdvice).</li>
+          <li>Built scalable <b>multi-tenant ERP</b>, subscription, billing and customer management microservices following <b>SOLID</b> principles, owning backend development from system design to production deployment.</li>
+          <li>Resolved <b>Hibernate N+1 queries</b> with fetch joins and entity graphs, tuned lazy/eager loading and SQL indexing, improving API response time by <b>20–30%</b>.</li>
+          <li>Implemented stateless <b>JWT authentication</b> via a custom Spring Security filter chain and method-level <b>RBAC</b> (@PreAuthorize) across 10+ secured endpoints.</li>
+          <li>Containerized Spring Boot services with <b>Docker</b> and shipped them through <b>CI/CD pipelines</b> with Maven builds, ensuring reliable, repeatable releases.</li>
         </ul>
+      </div>
       </div>
     </div>
   </div>
@@ -504,27 +509,27 @@
   <div class="wrap">
     <p class="eyebrow reveal">Featured work</p>
     <h2 class="reveal">Systems I've built <span class="gt">in production</span></h2>
-    <p class="lead reveal">Both run at Goorbit Technology and serve real users. The code is proprietary, so here's what I built and the impact it had.</p>
-    <div class="projects">
+    <p class="lead reveal">These run at Goorbit Technology and serve real users. The code is proprietary, so here's the engineering behind them and the impact it had.</p>
+    <div class="projects" id="projects-grid">
       <article class="proj glass tilt reveal">
         <div class="proj-top">
           <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div>
           <span class="live"><i></i>IN PRODUCTION</span>
         </div>
         <h3>Multi-Tenant ERP Platform</h3>
-        <p>A modular ERP backend serving multiple educational institutions, with strict per-tenant data isolation and a unified academic management module.</p>
+        <p>A modular ERP backend serving multiple educational institutions, with tenant-aware data access, strict per-institution data isolation and a unified academic management module.</p>
         <div class="impact">
           <div><b class="gt">−30%</b><span>onboarding time</span></div>
           <div><b class="gt">&lt;200ms</b><span>response under load</span></div>
           <div><b class="gt">−40%</b><span>manual ops effort</span></div>
         </div>
         <ul>
-          <li>Multi-tenant architecture with isolated data per institution</li>
-          <li>Enrolment, session scheduling and course assignment workflows</li>
-          <li>Pagination, dynamic filtering and response caching on high-traffic APIs</li>
-          <li>SQL optimisation, N+1 fixes and Hibernate mapping tuning</li>
+          <li>Multi-tenant architecture with tenant-aware data access and isolated data per institution</li>
+          <li>Enrolment, session scheduling and course assignment modules on normalized relational schemas and JPA entity relationships</li>
+          <li>Server-side pagination and sorting (Spring Data Pageable), dynamic filtering and response caching on high-traffic APIs</li>
+          <li>Hibernate N+1 elimination with fetch joins and entity graphs, lazy/eager tuning and SQL indexing</li>
         </ul>
-        <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">MySQL</span><span class="tag">Hibernate/JPA</span><span class="tag">Docker</span><span class="tag">Kubernetes</span></div>
+        <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring Data JPA</span><span class="tag">Hibernate</span><span class="tag">MySQL</span><span class="tag">Docker</span></div>
       </article>
 
       <article class="proj glass tilt reveal" style="--d:.12s">
@@ -533,25 +538,21 @@
           <span class="live"><i></i>IN PRODUCTION</span>
         </div>
         <h3>Subscription, Billing &amp; Customer Management</h3>
-        <p>A unified backend combining subscriptions, dynamic billing, invoicing and customer management, secured with JWT and role-based access.</p>
+        <p>A unified backend for subscriptions, rule-based billing, invoicing and customer management, with loosely coupled service layers and stateless JWT security.</p>
         <div class="impact">
           <div><b class="gt">−35%</b><span>inter-service deps</span></div>
           <div><b class="gt">+25%</b><span>billing accuracy</span></div>
           <div><b class="gt">5+</b><span>pricing tiers</span></div>
         </div>
         <ul>
-          <li>Configurable pricing models with automated tax rules</li>
-          <li>Automated invoice generation and real-time payment tracking</li>
-          <li>Stateless JWT auth and RBAC across 10+ secured endpoints</li>
+          <li>Rule-based billing with configurable pricing models and automated tax rules</li>
+          <li>Automated invoice generation and real-time payment tracking in @Transactional workflows for data consistency</li>
+          <li>Stateless JWT authentication via a custom Spring Security filter chain and method-level RBAC (@PreAuthorize)</li>
           <li>Cut manual billing configuration effort by 40%</li>
         </ul>
         <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring Security</span><span class="tag">JWT</span><span class="tag">SQL</span></div>
       </article>
     </div>
-
-    <h3 class="reveal" style="margin-top:44px;font-size:1.35rem">Open source on GitHub</h3>
-    <div class="repos" id="repos"></div>
-    <p class="repos-note reveal">See everything on <a href="https://github.com/BhawnaSingh3010" target="_blank" rel="noopener">github.com/BhawnaSingh3010 →</a></p>
   </div>
 </section>
 
@@ -559,13 +560,13 @@
   <div class="wrap">
     <p class="eyebrow reveal">Tech stack</p>
     <h2 class="reveal">Skills &amp; tools</h2>
-    <div class="skills">
-      <div class="skill glass reveal"><h3><em>01</em>Languages</h3><div class="chips"><span class="chip hot">Java</span><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">C/C++</span><span class="chip">JavaScript</span><span class="chip">HTML</span><span class="chip">CSS</span></div></div>
-      <div class="skill glass reveal" style="--d:.08s"><h3><em>02</em>Frameworks</h3><div class="chips"><span class="chip hot">Spring Boot</span><span class="chip">Spring MVC</span><span class="chip">Spring Security</span><span class="chip">Spring Data JPA</span><span class="chip">Hibernate</span><span class="chip">JWT</span><span class="chip">REST API Design</span></div></div>
-      <div class="skill glass reveal" style="--d:.16s"><h3><em>03</em>Cloud &amp; DevOps</h3><div class="chips"><span class="chip hot">AWS</span><span class="chip hot">Docker</span><span class="chip hot">Kubernetes</span><span class="chip">CI/CD</span><span class="chip">Git/GitHub</span><span class="chip">Maven</span></div></div>
-      <div class="skill glass reveal"><h3><em>04</em>Databases</h3><div class="chips"><span class="chip hot">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">Query Optimisation</span></div></div>
-      <div class="skill glass reveal" style="--d:.08s"><h3><em>05</em>Tools</h3><div class="chips"><span class="chip">Postman</span><span class="chip">JIRA</span><span class="chip">SAS</span></div></div>
-      <div class="skill glass reveal" style="--d:.16s"><h3><em>06</em>Concepts</h3><div class="chips"><span class="chip hot">Microservices</span><span class="chip">Multi-Tenancy</span><span class="chip">System Design</span><span class="chip">SOLID</span><span class="chip">OOP</span><span class="chip">DSA</span><span class="chip">DBMS</span><span class="chip">Agile/Scrum</span></div></div>
+    <div class="skills" id="skills-grid">
+      <div class="skill glass reveal"><h3><em>01</em>Languages &amp; Frameworks</h3><div class="chips"><span class="chip hot">Java</span><span class="chip hot">Spring Boot</span><span class="chip">SQL</span><span class="chip">Spring MVC</span><span class="chip">Spring Security</span><span class="chip">Spring Data JPA</span><span class="chip">Hibernate</span><span class="chip">JPA</span><span class="chip">JPQL</span><span class="chip">JWT</span></div></div>
+      <div class="skill glass reveal" style="--d:.08s"><h3><em>02</em>Backend &amp; Architecture</h3><div class="chips"><span class="chip hot">Microservices</span><span class="chip hot">RESTful API Design</span><span class="chip">Multi-Tenant Architecture</span><span class="chip">System Design</span><span class="chip">SOLID Principles</span><span class="chip">Caching</span><span class="chip">Distributed Systems</span><span class="chip">Scalable Systems</span><span class="chip">Event-Driven Architecture</span></div></div>
+      <div class="skill glass reveal" style="--d:.16s"><h3><em>03</em>Datastores</h3><div class="chips"><span class="chip hot">MySQL</span><span class="chip hot">PostgreSQL</span><span class="chip">Redis</span></div></div>
+      <div class="skill glass reveal"><h3><em>04</em>Cloud &amp; DevOps</h3><div class="chips"><span class="chip hot">AWS (EC2, S3, RDS, IAM, EKS, CloudWatch)</span><span class="chip hot">Docker</span><span class="chip">Jenkins</span><span class="chip">CI/CD Pipelines</span><span class="chip">Maven</span></div></div>
+      <div class="skill glass reveal" style="--d:.08s"><h3><em>05</em>Developer Tools</h3><div class="chips"><span class="chip hot">Git</span><span class="chip hot">GitHub</span><span class="chip">Postman</span><span class="chip">Swagger</span><span class="chip">JIRA</span><span class="chip">SAS</span></div></div>
+      <div class="skill glass reveal" style="--d:.16s"><h3><em>06</em>CS Fundamentals</h3><div class="chips"><span class="chip hot">Data Structures &amp; Algorithms</span><span class="chip hot">DBMS</span><span class="chip">Operating Systems</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">OOPs</span></div></div>
     </div>
   </div>
 </section>
@@ -574,14 +575,16 @@
   <div class="wrap">
     <p class="eyebrow reveal">Recognition</p>
     <h2 class="reveal">Achievements &amp; education</h2>
-    <div class="ach">
+    <div class="ach" id="ach-grid">
       <div class="glass reveal"><div class="badge">🏆</div><h3>Smart India Hackathon (Internal)</h3><p>Ranked 2nd out of 50+ teams for innovative solution design and rapid prototyping.</p></div>
-      <div class="glass reveal" style="--d:.1s"><div class="badge">📄</div><h3>ICOTET 2024: Research Paper</h3><p>Authored and presented a peer-reviewed paper at an international technical conference.</p></div>
+      <div class="glass reveal" style="--d:.1s"><div class="badge">📄</div><h3>ICOTET 2024: Research Paper</h3><p>Authored and presented a peer-reviewed research paper at an international technical conference on emerging engineering research.</p></div>
       <div class="glass reveal" style="--d:.2s"><div class="badge">🎓</div><h3>Java Spring Boot Certification</h3><p>Udemy: Spring Framework, REST APIs, dependency injection and microservices architecture.</p></div>
     </div>
+    <div id="edu-list">
     <div class="edu glass reveal">
       <div><h3>B.Tech in Information Technology</h3><p>Ajay Kumar Garg Engineering College (AKTU), Ghaziabad</p></div>
       <span class="pill">2020 – 2024 · CGPA 7.4</span>
+    </div>
     </div>
   </div>
 </section>
@@ -595,7 +598,7 @@
       <div class="cta">
         <a class="btn primary magnetic" href="mailto:bhawna.singh3022@gmail.com">Say hello ✉</a>
         <a class="btn magnetic" href="https://www.linkedin.com/in/bhawna-singh-93b2a81a0/" target="_blank" rel="noopener">Connect on LinkedIn</a>
-        <a class="btn magnetic" href="Bhawna_Singh_Resume.pdf" download>Resume (PDF)</a>
+        <a class="btn magnetic resume-link" href="Bhawna_Singh_Resume.pdf" download>Resume (PDF)</a>
       </div>
     </div>
   </div>
@@ -650,13 +653,14 @@ const io = new IntersectionObserver(es => es.forEach(e => {
 }), {threshold:0, rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-/* ---------- hero: rotating typed text ---------- */
+/* ---------- hero: rotating typed text (phrases can be replaced by the API content) ---------- */
+let words = ['scalable RESTful APIs', 'Spring Boot microservices', 'multi-tenant ERP systems', 'secure JWT + RBAC auth', 'tuned JPA/Hibernate data layers', 'cloud-ready apps on AWS'];
 function startTyped(){
-  const words = ['scalable REST APIs', 'Spring Boot microservices', 'multi-tenant ERP systems', 'secure JWT + RBAC auth', 'cloud-ready apps on AWS'];
   const el = $('#typed');
   if (reduce) { el.textContent = words[0]; return; }
   let w = 0, c = words[0].length, del = true;
   setTimeout(function tick(){
+    if (w >= words.length) { w = 0; c = Math.min(c, words[0].length); }
     el.textContent = words[w].slice(0, c);
     let wait = del ? 35 : 70;
     if (del && c === 0) { del = false; w = (w + 1) % words.length; wait = 300; }
@@ -773,42 +777,120 @@ function runTerminal(){
 })();
 
 /* ---------- pointer effects: glow, spotlight, tilt, magnetic buttons ---------- */
-if (!reduce && matchMedia('(pointer:fine)').matches){
+const finePointer = !reduce && matchMedia('(pointer:fine)').matches;
+function bindTilt(root){
+  if (!finePointer) return;
+  root.querySelectorAll('.tilt:not([data-tilt])').forEach(c => {
+    c.dataset.tilt = '1';
+    c.addEventListener('mousemove', e => { if (!c.classList.contains('in')) return; const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      c.style.transform = `perspective(900px) rotateY(${x * 7}deg) rotateX(${-y * 7}deg) translateY(-4px)`; });
+    c.addEventListener('mouseleave', () => c.style.transform = '');
+  });
+}
+if (finePointer){
   const glow = $('#glow');
   addEventListener('mousemove', e => { glow.style.left = e.clientX + 'px'; glow.style.top = e.clientY + 'px'; }, {passive:true});
   document.addEventListener('mousemove', e => {
     const c = e.target.closest && e.target.closest('.glass'); if (!c) return;
     const r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px');
   }, {passive:true});
-  document.querySelectorAll('.tilt').forEach(c => {
-    c.addEventListener('mousemove', e => { if (!c.classList.contains('in')) return; const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-      c.style.transform = `perspective(900px) rotateY(${x * 7}deg) rotateX(${-y * 7}deg) translateY(-4px)`; });
-    c.addEventListener('mouseleave', () => c.style.transform = '');
-  });
+  bindTilt(document);
   document.querySelectorAll('.magnetic').forEach(b => {
     b.addEventListener('mousemove', e => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .18}px,${(e.clientY - r.top - r.height / 2) * .25 - 2}px)`; });
     b.addEventListener('mouseleave', () => b.style.transform = '');
   });
 }
 
-/* ---------- live GitHub repos ---------- */
+/* ---------- dynamic content from the Portfolio API ----------
+   API_BASE is the deployed Spring Boot API (github.com/BhawnaSingh3010/portfolio-api), e.g. 'https://<your-app>.onrender.com'.
+   Leave it empty to serve only the content written in this file. The HTML above is a pre-rendered fallback:
+   if the API is asleep, slow or down, visitors still see the full page; when it answers, the page re-renders from it. */
+const API_BASE = '';
+
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const langColor = {Java:'#f89820', JavaScript:'#f1e05a', HTML:'#e34c26', CSS:'#563d7c', Python:'#3572A5', TypeScript:'#3178c6'};
-fetch('https://api.github.com/users/BhawnaSingh3010/repos?sort=updated&per_page=100')
-  .then(r => r.ok ? r.json() : Promise.reject())
-  .then(list => {
-    const repos = list.filter(r => !r.fork && r.name.toLowerCase() !== 'bhawnasingh3010.github.io')
-      .sort((a, b) => b.stargazers_count - a.stargazers_count || new Date(b.pushed_at) - new Date(a.pushed_at)).slice(0, 6);
-    if (!repos.length) throw 0;
-    const box = $('#repos');
-    box.innerHTML = repos.map((r, i) => `
-      <a class="repo glass" href="${esc(r.html_url)}" target="_blank" rel="noopener">
-        <h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h12a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4z"/></svg>${esc(r.name)}</h4>
-        <p>${esc(r.description || 'Source code and implementation on GitHub.')}</p>
-        <small><i style="background:${langColor[r.language] || '#a78bfa'}"></i>${esc(r.language || 'Code')} · ★ ${r.stargazers_count} · ${new Date(r.pushed_at).toLocaleDateString('en-IN', {month:'short', year:'numeric'})}</small>
-      </a>`).join('');
-  })
-  .catch(() => { $('#repos').style.display = 'none'; });
-</script>
+const isHttps = u => typeof u === 'string' && /^https:\/\/\S+$/.test(u);
+const ICONS = [
+  '<path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/>',
+  '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/>',
+  '<path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/>'
+];
+const svg = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">${p}</svg>`;
+
+/* "20–30%" -> prefix "20–", 30, suffix "%": the last number in the value is the one that counts up. */
+function statSpan(value){
+  const m = String(value).match(/^(.*?)(\d+(?:\.\d+)?)(\D*)$/);
+  if (!m) return `<span class="gt">${esc(value)}</span>`;
+  const dec = (m[2].split('.')[1] || '').length;
+  return `<span class="gt" data-count="${esc(m[2])}" data-prefix="${esc(m[1])}" data-suffix="${esc(m[3])}" data-dec="${dec}">${esc(value)}</span>`;
+}
+
+function render(d){
+  const p = d.profile || {};
+  const exp = d.experience || [], edu = d.education || [];
+  if (p.fullName) $('#hero-name').textContent = p.fullName + '.';
+  if (p.statusText) $('#status-text').textContent = p.statusText;
+  document.querySelector('.status').hidden = p.openToWork === false;
+  if (p.heroLead) $('#hero-lead').textContent = p.heroLead;
+  if (p.typedPhrases && p.typedPhrases.length) words = p.typedPhrases;
+  if (p.about) $('#about-text').innerHTML = p.about.split(/\n\s*\n/).map(t => `<p>${esc(t.trim())}</p>`).join('');
+  $('#facts').innerHTML = [
+    ['Role', exp[0] && exp[0].title], ['Company', exp[0] && exp[0].company], ['Focus', p.focus],
+    ['Location', p.location], ['Education', edu[0] && edu[0].degree]
+  ].filter(f => f[1]).map(([k, v]) => `<div><span>${k}</span><b>${esc(v)}</b></div>`).join('');
+  if (p.email) document.querySelectorAll('a[href^="mailto:"]').forEach(a => a.href = 'mailto:' + p.email);
+  if (isHttps(p.linkedinUrl)) document.querySelectorAll('a[href*="linkedin.com"]').forEach(a => a.href = p.linkedinUrl);
+  if (isHttps(p.githubUrl)) document.querySelectorAll('a[href*="github.com/"]').forEach(a => a.href = p.githubUrl);
+
+  if (d.stats && d.stats.length) $('#stats-grid').innerHTML = d.stats.map((s, i) =>
+    `<div class="stat reveal" style="--d:${i * .1}s"><b>${statSpan(s.value)}</b><span>${esc(s.label)}</span></div>`).join('');
+
+  if (exp.length) $('#jobs').innerHTML = exp.map(j => `
+    <div class="job glass reveal">
+      <div class="job-head">
+        <div><h3>${esc(j.title)}</h3><div class="co">${esc(j.company)}${j.location ? ' · ' + esc(j.location) : ''}</div></div>
+        ${j.period ? `<span class="pill">${esc(j.period)}</span>` : ''}
+      </div>
+      <ul>${(j.bullets || []).map(b => `<li>${esc(b)}</li>`).join('')}</ul>
+    </div>`).join('');
+
+  if (d.projects && d.projects.length) $('#projects-grid').innerHTML = d.projects.map((pr, i) => `
+    <article class="proj glass tilt reveal" style="--d:${(i % 2) * .12}s">
+      <div class="proj-top">
+        <div class="proj-icon">${svg(ICONS[Math.min(i, ICONS.length - 1)])}</div>
+        ${pr.status ? `<span class="live"><i></i>${esc(pr.status)}</span>` : ''}
+      </div>
+      <h3>${esc(pr.title)}</h3>
+      ${pr.summary ? `<p>${esc(pr.summary)}</p>` : ''}
+      ${(pr.metrics || []).length ? `<div class="impact">${pr.metrics.map(m => `<div><b class="gt">${esc(m.value)}</b><span>${esc(m.label)}</span></div>`).join('')}</div>` : ''}
+      ${(pr.highlights || []).length ? `<ul>${pr.highlights.map(h => `<li>${esc(h)}</li>`).join('')}</ul>` : ''}
+      <div class="tags">${(pr.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
+    </article>`).join('');
+
+  if (d.skillGroups && d.skillGroups.length) $('#skills-grid').innerHTML = d.skillGroups.map((g, i) => `
+    <div class="skill glass reveal" style="--d:${(i % 3) * .08}s"><h3><em>${String(i + 1).padStart(2, '0')}</em>${esc(g.name)}</h3>
+      <div class="chips">${(g.skills || []).map((s, k) => `<span class="chip${k < 2 ? ' hot' : ''}">${esc(s)}</span>`).join('')}</div></div>`).join('');
+
+  if (d.achievements && d.achievements.length) $('#ach-grid').innerHTML = d.achievements.map((a, i) => `
+    <div class="glass reveal" style="--d:${(i % 3) * .1}s">${a.icon ? `<div class="badge">${esc(a.icon)}</div>` : ''}<h3>${esc(a.title)}</h3><p>${esc(a.description)}</p></div>`).join('');
+
+  if (edu.length) $('#edu-list').innerHTML = edu.map(e => `
+    <div class="edu glass reveal">
+      <div><h3>${esc(e.degree)}</h3><p>${esc(e.institution)}</p></div>
+      <span class="pill">${[e.period, e.grade].filter(Boolean).map(esc).join(' · ')}</span>
+    </div>`).join('');
+
+  if (d.resume && d.resume.available) document.querySelectorAll('.resume-link').forEach(a => a.href = API_BASE + '/api/v1/resume');
+
+  document.querySelectorAll('.reveal:not(.in)').forEach(el => io.observe(el));
+  bindTilt(document);
+  onScroll();
+}
+
+if (API_BASE) {
+  fetch(API_BASE + '/api/v1/portfolio', {signal: AbortSignal.timeout(12000)})
+    .then(r => r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)))
+    .then(render)
+    .catch(err => console.info('Portfolio API unavailable, showing built-in content.', err.message));
+}</script>
 </body>
 </html>
